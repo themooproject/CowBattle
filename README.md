@@ -1,4 +1,4 @@
-🐄 Cow Battle
+# 🐄 Cow Battle
 
 A batalha bovina começou!
 
@@ -8,7 +8,7 @@ Criado a partir de uma ideia espontânea, o projeto nasceu para transformar mome
 
 ---
 
-📱 Baixe o jogo
+## 📱 Baixe o jogo
 
 A principal forma de jogar Cow Battle é através do aplicativo Android.
 
@@ -18,26 +18,26 @@ O aplicativo oferece uma maneira prática de acessar o jogo diretamente pelo And
 
 «Requisitos: Android e conexão com a internet para carregar o jogo hospedado.»
 
-🎮 Sobre o jogo
+## 🎮 Sobre o jogo
 
 - Multiplayer local para dois jogadores.
 - Dois jogadores no mesmo dispositivo.
 - Partidas rápidas e descontraídas.
 - Interface adaptada para dispositivos móveis.
 
-🌐 Versão Web
+## 🌐 Versão Web
 
 Também é possível jogar diretamente pelo navegador, sem instalar o aplicativo.
 
 "Jogar Cow Battle" (https://themooproject.github.io/CowBattle/)
 
-📸 Screenshots
+## 📸 Screenshots
 
 Capturas de tela do jogo serão adicionadas aqui.
 
 ---
 
-🛠️ Tecnologias
+## 🛠️ Tecnologias
 
 Cow Battle utiliza tecnologias web para sua implementação.
 
@@ -48,11 +48,11 @@ JavaScript| Lógica e jogabilidade
 Android WebView| Aplicativo Android
 GitHub Pages| Hospedagem da versão web
 
-Como funciona o APK?
+## Como funciona o APK?
 
 A versão Android utiliza uma WebView para carregar o jogo hospedado no GitHub Pages. Dessa forma, as versões Android e Web compartilham a mesma implementação do jogo.
 
-📦 Instalação
+## 📦 Instalação
 
 1. Acesse a seção de "Releases" (../../releases).
 2. Baixe o APK disponível.
@@ -60,11 +60,11 @@ A versão Android utiliza uma WebView para carregar o jogo hospedado no GitHub P
 4. Siga as instruções de instalação do sistema.
 5. Abra o Cow Battle e comece a jogar!
 
-📜 Licença
+## 📜 Licença
 
 Consulte o arquivo "LICENSE" deste repositório para informações sobre a licença e utilização do projeto.
 
-🐄 The Moo Project
+## 🐄 The Moo Project
 
 Cow Battle faz parte do The Moo Project, uma iniciativa independente dedicada a criar projetos diferentes, experimentais e, naturalmente, com vacas.
 
