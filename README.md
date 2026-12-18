@@ -12,7 +12,7 @@ Criado a partir de uma ideia espontânea, o projeto nasceu para transformar mome
 
 A principal forma de jogar Cow Battle é através do aplicativo Android.
 
-"⬇️ Baixar APK" (../../releases/latest)
+[⬇️ Baixar APK](https://github.com/TheMooProject/CowBattle/releases/latest)
 
 O aplicativo oferece uma maneira prática de acessar o jogo diretamente pelo Android.
 
@@ -29,7 +29,7 @@ O aplicativo oferece uma maneira prática de acessar o jogo diretamente pelo And
 
 Também é possível jogar diretamente pelo navegador, sem instalar o aplicativo.
 
-"Jogar Cow Battle" (https://themooproject.github.io/CowBattle/)
+[Jogar Cow Battle](https://themooproject.github.io/CowBattle/)
 
 ## 📸 Screenshots
 
